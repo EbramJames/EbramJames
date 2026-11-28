@@ -43,6 +43,20 @@ A modern, re-engineered **cross-platform network proxy client** for Windows, mac
 ![Ali's GitHub stats](https://github-readme-stats.vercel.app/api?username=EbramJames&show_icons=true&theme=transparent)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=EbramJames&layout=compact&theme=transparent)
 
+![GitHub streak](https://streak-stats.demolab.com?user=EbramJames&theme=transparent)
+
+</div>
+
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake.svg">
+</picture>
+
 </div>
 
 ---
@@ -50,5 +64,11 @@ A modern, re-engineered **cross-platform network proxy client** for Windows, mac
 <div align="center">
 
 ⭐ If one of my projects helps you, a star means a lot — it helps others discover it too.
+
+</div>
+
+<div align="center">
+
+![Profile views](https://komarev.com/ghpvc/?username=EbramJames&label=Profile%20views&color=0e75b6&style=flat)
 
 </div>
