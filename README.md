@@ -16,9 +16,6 @@ Building modern desktop & web applications with clean code, performance, and con
 A lightweight, customizable **Dynamic Island for Windows 10 & 11** — a sleek pill at the top of your screen for media, notifications, clipboard, files and AI voice tools.
 `Rust` · `Tauri` · [⬇ Download the latest release](https://github.com/EbramJames/PILLVYN/releases/latest)
 
-### [VEXORA](https://github.com/EbramJames/VEXORA)
-An **AI-native security auditing, static reverse engineering & network analysis IDE** for Windows — SAST, secret scanning, PE/ELF inspection and an agentic security copilot, in English and فارسی.
-`TypeScript`
 
 ### [Next-N](https://github.com/EbramJames/Next-N)
 A modern, re-engineered **cross-platform network proxy client** for Windows, macOS and Linux, powered by Xray-core, sing-box and mihomo behind a clean unified workspace.
