@@ -47,6 +47,18 @@ A modern, re-engineered **cross-platform network proxy client** for Windows, mac
 
 </div>
 
+---
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/EbramJames/EbramJames/output/github-contribution-grid-snake.svg">
+</picture>
+
+</div>
+
 
 ---
 
